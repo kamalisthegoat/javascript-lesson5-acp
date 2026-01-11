@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h2>tinu favorite color among green pink and red and favorite cars</h2>
+    
+
+    <p id="colour"></p>
+    <p id="myjoin"></p>
+    <p id="myfirstpop"></p>
+    <p id="mysecondpop"></p>
+    <script>
+        var colour = [
+            "green",
+            "pink",
+            "red"
+        ];
+        document.getElementById("colour").innerHTML = colour[0]; 
+        </script>
+
+        
+        <script>
+            var cars = ["lamborghini", "benz", "porsche", "ferrari"];
+
+            document.getElementById("myjoin").innerHTML = cars.join(" * ")
+            document.getElementById("myfirstpop").innerHTML = cars;
+            cars.pop();
+             document.getElementById("mysecondpop").innerHTML = cars
+        </script>
+</body>
+</html>
+    
